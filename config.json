@@ -1,0 +1,43 @@
+{
+    "random_state": 42,
+    "model": {
+        "hidden_layers": [128, 64, 32],
+        "dropout_rate": 0.3,
+        "learning_rate": 0.001,
+        "batch_size": 32,
+        "epochs": 100,
+        "early_stop_patience": 10,
+        "validation_split": 0.2
+    },
+    "data": {
+        "total_samples": 2000,
+        "job_categories": [
+            "前端开发工程师",
+            "后端开发工程师",
+            "数据分析师",
+            "算法工程师",
+            "产品经理",
+            "UI/UX设计师",
+            "测试工程师",
+            "运维工程师",
+            "安全工程师",
+            "项目经理"
+        ],
+        "skills_list": [
+            "Python", "Java", "JavaScript", "C++", "Go", "Rust",
+            "SQL", "Spark", "Hadoop", "TensorFlow", "PyTorch",
+            "React", "Vue", "Angular", "Django", "Spring",
+            "Docker", "Kubernetes", "Linux", "Git", "Figma",
+            "Tableau", "Excel", "Scrum", "Agile"
+        ],
+        "education_levels": ["专科", "本科", "硕士", "博士"]
+    },
+    "paths": {
+        "data_dir": "file/data",
+        "model_dir": "file/models",
+        "log_dir": "file/logs"
+    },
+    "output": {
+        "student_id": "23053080615"
+    }
+}

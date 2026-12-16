@@ -1,0 +1,119 @@
+{
+  "job_descriptions": [
+    {
+      "title": "前端开发工程师",
+      "required_skills": [
+        "JavaScript",
+        "React",
+        "Vue",
+        "CSS",
+        "HTML"
+      ],
+      "avg_salary": "18-35万/年",
+      "demand_level": "高"
+    },
+    {
+      "title": "后端开发工程师",
+      "required_skills": [
+        "Java",
+        "Python",
+        "Go",
+        "SQL",
+        "Spring"
+      ],
+      "avg_salary": "20-40万/年",
+      "demand_level": "高"
+    },
+    {
+      "title": "数据分析师",
+      "required_skills": [
+        "SQL",
+        "Python",
+        "Excel",
+        "Tableau",
+        "Spark"
+      ],
+      "avg_salary": "15-30万/年",
+      "demand_level": "中"
+    },
+    {
+      "title": "算法工程师",
+      "required_skills": [
+        "Python",
+        "TensorFlow",
+        "PyTorch",
+        "C++"
+      ],
+      "avg_salary": "30-60万/年",
+      "demand_level": "高"
+    },
+    {
+      "title": "产品经理",
+      "required_skills": [
+        "Scrum",
+        "Agile",
+        "Figma",
+        "Excel"
+      ],
+      "avg_salary": "20-45万/年",
+      "demand_level": "中"
+    },
+    {
+      "title": "UI/UX设计师",
+      "required_skills": [
+        "Figma",
+        "Sketch",
+        "Photoshop"
+      ],
+      "avg_salary": "15-30万/年",
+      "demand_level": "中"
+    },
+    {
+      "title": "测试工程师",
+      "required_skills": [
+        "Python",
+        "Selenium",
+        "JMeter",
+        "Git"
+      ],
+      "avg_salary": "12-28万/年",
+      "demand_level": "中"
+    },
+    {
+      "title": "运维工程师",
+      "required_skills": [
+        "Linux",
+        "Docker",
+        "Kubernetes",
+        "Python"
+      ],
+      "avg_salary": "18-35万/年",
+      "demand_level": "中"
+    },
+    {
+      "title": "安全工程师",
+      "required_skills": [
+        "Python",
+        "C++",
+        "Linux",
+        "Network"
+      ],
+      "avg_salary": "25-50万/年",
+      "demand_level": "高"
+    },
+    {
+      "title": "项目经理",
+      "required_skills": [
+        "Scrum",
+        "Agile",
+        "PMP",
+        "Excel"
+      ],
+      "avg_salary": "25-50万/年",
+      "demand_level": "中"
+    }
+  ],
+  "data_source": "local_file",
+  "privacy_note": "所有数据均已脱敏处理，不包含个人身份信息",
+  "collect_time": "2026-10-10 20:41:45"
+}
